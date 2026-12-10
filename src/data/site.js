@@ -2,7 +2,7 @@ export const siteName = 'Jayden Teoh'
 export const siteUrl = 'https://jaydenteoh.github.io'
 export const siteDescription =
   'Jayden Teoh is a student researcher writing about machine learning, research, and papers.'
-export const defaultOgImage = '/images/profile_pic_2.jpg'
+export const defaultOgImage = '/images/profile_pic_3.jpg'
 
 // Trailing-slash canonical form. GitHub Pages serves directory routes
 // (e.g. /blog/2026/nextlat/index.html) and 301-redirects the no-slash URL to

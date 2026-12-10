@@ -78,8 +78,8 @@ export default function Home() {
           </div>
 
           <div className="bio-portrait">
-            <a href="/images/profile_pic_2.jpg">
-              <img src="/images/profile_pic_2.jpg" alt="profile photo" />
+            <a href="/images/profile_pic_3.jpg">
+              <img src="/images/profile_pic_3.jpg" alt="profile photo" />
             </a>
           </div>
         </section>
